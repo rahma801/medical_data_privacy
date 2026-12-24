@@ -1,0 +1,11 @@
+Patient_ID,Full_Name,Phone,Age,City,Gender,Diagnosis,Blood_Type,Admission_Date,Doctor
+P001,Ahmed Benali,0550123456,25,Setif,Male,Diabetes,A+,2026-01-10,Dr_Samir
+P002,Sara Haddad,0661234567,34,Algiers,Female,Asthma,O+,2026-01-12,Dr_Nadia
+P003,Yacine Amrani,0772345678,45,Setif,Male,Hypertension,B+,2026-01-15,Dr_Samir
+P004,Meriem Saidi,0553456789,29,Bejaia,Female,Anemia,A-,2026-01-18,Dr_Lina
+P005,Karim Mansouri,0664567890,52,Oran,Male,Diabetes,O-,2026-01-20,Dr_Nadia
+P006,Lina Boudiaf,0775678901,41,Setif,Female,Asthma,AB+,2026-01-22,Dr_Samir
+P007,Amine Cherif,0556789012,23,Constantine,Male,Anemia,B-,2026-01-25,Dr_Lina
+P008,Nour Belkacem,0667890123,37,Algiers,Female,Hypertension,A+,2026-01-28,Dr_Nadia
+P009,Riad Kaci,0778901234,60,Oran,Male,Diabetes,O+,2026-02-01,Dr_Samir
+P010,Imane Ferhat,0559012345,31,Bejaia,Female,Asthma,AB-,2026-02-04,Dr_Lina

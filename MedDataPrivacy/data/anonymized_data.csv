@@ -1,0 +1,11 @@
+Patient_ID,Age,City,Gender,Diagnosis,Blood_Type,Admission_Date,Doctor
+PAT-E2E05EA1,20-29,eastern algeria,Male,Diabetes,A+,2026-01,Dr_Samir
+PAT-3F53AAA4,30-39,northern algeria,Female,Asthma,O+,2026-01,Dr_Nadia
+PAT-A9761C89,40-49,eastern algeria,Male,Hypertension,B+,2026-01,Dr_Samir
+PAT-519ADAEE,20-29,eastern algeria,Female,Anemia,A-,2026-01,Dr_Lina
+PAT-BEB7AE02,50-59,western algeria,Male,Diabetes,O-,2026-01,Dr_Nadia
+PAT-C728198E,40-49,eastern algeria,Female,Asthma,AB+,2026-01,Dr_Samir
+PAT-896CA468,20-29,eastern algeria,Male,Anemia,B-,2026-01,Dr_Lina
+PAT-F6AA64D4,30-39,northern algeria,Female,Hypertension,A+,2026-01,Dr_Nadia
+PAT-A142D1F9,60-69,western algeria,Male,Diabetes,O+,2026-02,Dr_Samir
+PAT-C08F06BB,30-39,eastern algeria,Female,Asthma,AB-,2026-02,Dr_Lina

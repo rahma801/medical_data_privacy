@@ -1,0 +1,3 @@
+Information,Original,Anonymized,removed columns,retained columns,generalized columns
+Number of columns,10,8,"Full_Name,Phone","Patient_ID,Age,City,Gender,Diagnosis,Blood_Type,Admission_Date,Doctor","Age,City,Admission_Date"
+Number of records,10,10,,,
